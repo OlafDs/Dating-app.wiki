@@ -1,6 +1,6 @@
 ### Javascript Linting
 
-What kind of JS linting are there?
+What kind of JS linting are there❔ 💭
 
 **ESLint**
 
@@ -16,7 +16,7 @@ What kind of JS linting are there?
 
 ### CSS Linting
 
-What kind of CSS linting are there?
+What kind of CSS linting are there❔💭
 
 **Stylelint**
 
@@ -29,7 +29,7 @@ What kind of CSS linting are there?
 
 ### HTML Linting
 
-What kind of HTML linting are there?
+What kind of HTML linting are there❔💭
 
 **HTML Validator**
 
