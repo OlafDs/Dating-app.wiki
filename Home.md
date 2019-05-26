@@ -9,4 +9,4 @@ Here you'll see the research i did every week including:
 * Quality reviews (week 5+)
 * Peer Reviews (week 5+)
 
-If you got any questions feel free to contact here on Github ⛄️
+If you got any questions feel free to contact me here on Github ⛄️
