@@ -1,16 +1,19 @@
+# Github Workflow:octocat:
+
 ## Branches
+
 
 ## 1. Pull
 
-Elke keer dat een teamlid iets toevoegt, verandert aan zijn code word eerst de gezamenlijk [dev branch](https://github.com/OlafDs/Dating-app) gepullt. Op deze manier zorgen wij er voor dat iedereen aan dezelfde versie van het project werkt.
+Everytime a team member is going to work on the project he first has to pull the joint [dev branch](https://github.com/EyobDejene/TechTeam/tree/dev). OBy doing this you know you're working on the newest up to date version of the project.
 
 ```
-git pull origin master
+git pull origin dev
 ```
 
 ## 2. Commit
 
-Elke keer dat iemand iets verandert of toevoegt commit het teamlid dit naar zijn eigen branch, dit gebeurt bij elke minor change. Op deze manier blijft het overzichtelijk wat wanneer verandert is, en kan er makkelijker gebacktracked worden. In de commit message word gebruik gemaakt van gitmoji om aan te geven waar de change of toevoeging over gaat.
+Everytime a team member is making a change or adding a functionality of some sort, he makes a commit to his own branch. This is even done when making a minor change. By doing this it's easier to see what and when something was change, and it's in case of emergency possible to backtrack these changes. In the commit message we make use of Gitmoji to inidicate what the commit is about.
 
 ```
 git commit -m":lipstick: Added some additional styling to the form"
@@ -18,7 +21,7 @@ git commit -m":lipstick: Added some additional styling to the form"
 
 ## 3. Push
 
-Als een teamlid klaar is met een major change pusht hij zijn commits. Als hij denkt dat alles werkt maakt hij een pull request aan. Deze pull request moet tenminste door de gitmaster gereviewed worden(Eyob). Het is wel de bedoeling dat iedereen een review request krijgt, zo kunnen er meer mensen naar kijken en kunnen evt issues worden opgevangen.
+When a team member is done with a major change he pushes his commits. He then proceeds to make a Pull request to merge with our dev branch. The pull request has to at least be reviewed by the gitmaster(Eyob). Everyone in the team will get a review request, by doing this we can tackle errors cause more people are seeing the code.
 
 ```
 git push
@@ -26,8 +29,8 @@ git push
 
 ## 4. Review
 
-De code word door elk teamlid gereviewed door de teamleden, en word als iedereen het ermee eens is gemerged.
+The code is being reviewed by every team member, and will be merged when reviewed.
 
 ## 5. Merge
 
-Nadat alles is goedgekeurd door iedereen word de code gemerged met de gezamenlijke [dev branch](https://github.com/EyobDejene/TechTeam/tree/dev). Vervolgens gaan wij weer terug naar stap 1, dit is hoe onze Github workflow in elkaar zit
+Code is being merged in the joint [dev branch](https://github.com/EyobDejene/TechTeam/tree/dev). 
